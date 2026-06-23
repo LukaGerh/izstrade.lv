@@ -1,0 +1,52 @@
+[Sat Jun 13 13:37:02.754280 2026] [authz_core:error] [pid 12204:tid 1992] [client ::1:44863] AH01630: client denied by server configuration: C:/www/izstrade.lv/
+[Sat Jun 13 13:37:07.135322 2026] [authz_core:error] [pid 12204:tid 1992] [client ::1:44863] AH01630: client denied by server configuration: C:/www/izstrade.lv/
+[Sat Jun 13 13:38:03.068872 2026] [authz_core:error] [pid 12204:tid 1992] [client 127.0.0.1:63726] AH01630: client denied by server configuration: C:/www/izstrade.lv/
+[Sat Jun 13 13:38:03.272537 2026] [authz_core:error] [pid 12204:tid 1992] [client 127.0.0.1:63726] AH01630: client denied by server configuration: C:/www/izstrade.lv/favicon.ico, referer: http://127.0.0.1/
+[Sat Jun 13 13:56:47.318086 2026] [authz_core:error] [pid 11472:tid 1924] [client 204.76.203.219:34784] AH01630: client denied by server configuration: C:/www/izstrade.lv/SDK
+[Sat Jun 13 13:59:12.045754 2026] [authz_core:error] [pid 26452:tid 1960] [client 127.0.0.1:14125] AH01630: client denied by server configuration: C:/www/izstrade.lv/
+[Sat Jun 13 13:59:12.212022 2026] [authz_core:error] [pid 26452:tid 1960] [client 127.0.0.1:14125] AH01630: client denied by server configuration: C:/www/izstrade.lv/favicon.ico, referer: http://izstrade.lv/
+[Sat Jun 13 13:59:13.333552 2026] [authz_core:error] [pid 26452:tid 1960] [client 127.0.0.1:14125] AH01630: client denied by server configuration: C:/www/izstrade.lv/
+[Sat Jun 13 13:59:13.446534 2026] [authz_core:error] [pid 26452:tid 1960] [client 127.0.0.1:14125] AH01630: client denied by server configuration: C:/www/izstrade.lv/favicon.ico, referer: http://izstrade.lv/
+[Sat Jun 13 13:59:13.530227 2026] [authz_core:error] [pid 26452:tid 1960] [client 127.0.0.1:14125] AH01630: client denied by server configuration: C:/www/izstrade.lv/
+[Sat Jun 13 13:59:13.656390 2026] [authz_core:error] [pid 26452:tid 1960] [client 127.0.0.1:14125] AH01630: client denied by server configuration: C:/www/izstrade.lv/favicon.ico, referer: http://izstrade.lv/
+[Sat Jun 13 13:59:13.716292 2026] [authz_core:error] [pid 26452:tid 1960] [client 127.0.0.1:14125] AH01630: client denied by server configuration: C:/www/izstrade.lv/
+[Sat Jun 13 13:59:13.887767 2026] [authz_core:error] [pid 26452:tid 1960] [client 127.0.0.1:14125] AH01630: client denied by server configuration: C:/www/izstrade.lv/favicon.ico, referer: http://izstrade.lv/
+[Sun Jun 14 17:13:47.595559 2026] [core:error] [pid 4956:tid 1924] [client 64.23.153.209:38444] AH10244: invalid URI path (/cgi-bin/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/bin/sh)
+[Sun Jun 14 18:04:42.415322 2026] [cgi:error] [pid 4956:tid 1800] [client 216.180.246.125:52078] AH02811: script not found or unable to stat: C:/xampp/cgi-bin/login.cgi
+[Tue Jun 16 21:10:16.222959 2026] [cgi:error] [pid 5860:tid 1956] [client 5.61.209.43:45042] AH02811: script not found or unable to stat: C:/xampp/cgi-bin/luci
+[Tue Jun 16 22:01:55.521485 2026] [cgi:error] [pid 5860:tid 1972] [client 5.61.209.43:51408] AH02811: script not found or unable to stat: C:/xampp/cgi-bin/luci
+[Tue Jun 16 22:56:24.277286 2026] [cgi:error] [pid 5860:tid 1928] [client 5.61.209.43:50496] AH02811: script not found or unable to stat: C:/xampp/cgi-bin/luci
+[Wed Jun 17 12:31:16.392150 2026] [core:error] [pid 27512:tid 1932] [client 35.187.103.145:37808] AH00135: Invalid method in request WXPD / HTTP/1.1
+[Wed Jun 17 12:37:10.694729 2026] [cgi:error] [pid 27512:tid 1972] [client 5.61.209.43:40138] AH02811: script not found or unable to stat: C:/xampp/cgi-bin/luci
+[Wed Jun 17 13:30:29.829117 2026] [cgi:error] [pid 27512:tid 1924] [client 5.61.209.43:43224] AH02811: script not found or unable to stat: C:/xampp/cgi-bin/luci
+[Wed Jun 17 14:22:27.826459 2026] [cgi:error] [pid 27512:tid 1924] [client 5.61.209.43:45512] AH02811: script not found or unable to stat: C:/xampp/cgi-bin/luci
+[Wed Jun 17 15:40:47.256564 2026] [core:error] [pid 27512:tid 1924] [client 110.35.80.116:43864] AH10244: invalid URI path (/cgi-bin/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/bin/sh)
+[Wed Jun 17 15:40:48.003663 2026] [core:error] [pid 27512:tid 1924] [client 110.35.80.116:43868] AH10244: invalid URI path (/cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh)
+[Wed Jun 17 15:41:05.434420 2026] [php:error] [pid 27512:tid 1924] [client 110.35.80.116:43880] script 'C:/www/izstrade.lv/index.php' not found or unable to stat
+[Wed Jun 17 15:41:06.399358 2026] [php:error] [pid 27512:tid 1924] [client 110.35.80.116:43880] script 'C:/www/izstrade.lv/index.php' not found or unable to stat
+[Wed Jun 17 15:41:06.866085 2026] [php:error] [pid 27512:tid 1924] [client 110.35.80.116:43880] script 'C:/www/izstrade.lv/index.php' not found or unable to stat
+[Wed Jun 17 16:02:49.326039 2026] [cgi:error] [pid 27512:tid 1924] [client 5.61.209.43:44146] AH02811: script not found or unable to stat: C:/xampp/cgi-bin/luci
+[Wed Jun 17 17:02:52.981215 2026] [cgi:error] [pid 27512:tid 1924] [client 5.61.209.43:54910] AH02811: script not found or unable to stat: C:/xampp/cgi-bin/luci
+[Wed Jun 17 17:48:29.496990 2026] [cgi:error] [pid 27512:tid 1928] [client 5.61.209.43:58544] AH02811: script not found or unable to stat: C:/xampp/cgi-bin/luci
+[Wed Jun 17 18:40:28.156726 2026] [cgi:error] [pid 27512:tid 1924] [client 5.61.209.43:52836] AH02811: script not found or unable to stat: C:/xampp/cgi-bin/luci
+[Wed Jun 17 19:30:09.692702 2026] [core:error] [pid 27512:tid 1924] [client 212.127.90.201:44076] AH10244: invalid URI path (/cgi-bin/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/bin/sh)
+[Wed Jun 17 19:30:10.193898 2026] [core:error] [pid 27512:tid 1924] [client 212.127.90.201:44080] AH10244: invalid URI path (/cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh)
+[Wed Jun 17 19:30:27.553032 2026] [php:error] [pid 27512:tid 1924] [client 212.127.90.201:33020] script 'C:/www/izstrade.lv/index.php' not found or unable to stat
+[Wed Jun 17 19:30:28.078634 2026] [cgi:error] [pid 27512:tid 1928] [client 5.61.209.43:53492] AH02811: script not found or unable to stat: C:/xampp/cgi-bin/luci
+[Wed Jun 17 19:30:28.627286 2026] [php:error] [pid 27512:tid 1924] [client 212.127.90.201:33020] script 'C:/www/izstrade.lv/index.php' not found or unable to stat
+[Wed Jun 17 19:30:29.125557 2026] [php:error] [pid 27512:tid 1924] [client 212.127.90.201:33020] script 'C:/www/izstrade.lv/index.php' not found or unable to stat
+[Wed Jun 17 19:38:42.968887 2026] [cgi:error] [pid 27512:tid 1928] [client 62.210.142.178:40040] AH02811: script not found or unable to stat: C:/xampp/cgi-bin/login.cgi
+[Wed Jun 17 19:53:56.980067 2026] [core:error] [pid 27512:tid 1928] [client 183.221.0.223:51080] AH10244: invalid URI path (/cgi-bin/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/bin/sh)
+[Wed Jun 17 19:53:57.712471 2026] [core:error] [pid 27512:tid 1928] [client 183.221.0.223:51096] AH10244: invalid URI path (/cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh)
+[Wed Jun 17 19:54:24.805136 2026] [php:error] [pid 27512:tid 1928] [client 183.221.0.223:51106] script 'C:/www/izstrade.lv/index.php' not found or unable to stat
+[Wed Jun 17 19:54:27.847542 2026] [php:error] [pid 27512:tid 1928] [client 183.221.0.223:51106] script 'C:/www/izstrade.lv/index.php' not found or unable to stat
+[Wed Jun 17 19:54:29.062885 2026] [php:error] [pid 27512:tid 1928] [client 183.221.0.223:51106] script 'C:/www/izstrade.lv/index.php' not found or unable to stat
+[Wed Jun 17 20:23:39.590839 2026] [cgi:error] [pid 27512:tid 1928] [client 5.61.209.43:54098] AH02811: script not found or unable to stat: C:/xampp/cgi-bin/luci
+[Wed Jun 17 21:17:31.053636 2026] [cgi:error] [pid 27512:tid 1928] [client 5.61.209.43:56132] AH02811: script not found or unable to stat: C:/xampp/cgi-bin/luci
+[Wed Jun 17 21:29:40.546862 2026] [core:error] [pid 27512:tid 1928] [client 172.185.40.47:32854] AH10244: invalid URI path (/cgi-bin/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/bin/sh)
+[Wed Jun 17 21:29:41.778991 2026] [core:error] [pid 27512:tid 1928] [client 172.185.40.47:32858] AH10244: invalid URI path (/cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh)
+[Wed Jun 17 21:30:27.816192 2026] [php:error] [pid 27512:tid 1928] [client 172.185.40.47:32864] script 'C:/www/izstrade.lv/index.php' not found or unable to stat
+[Wed Jun 17 21:30:30.193911 2026] [php:error] [pid 27512:tid 1928] [client 172.185.40.47:32864] script 'C:/www/izstrade.lv/index.php' not found or unable to stat
+[Wed Jun 17 21:30:31.271575 2026] [php:error] [pid 27512:tid 1928] [client 172.185.40.47:32864] script 'C:/www/izstrade.lv/index.php' not found or unable to stat
+[Wed Jun 17 22:04:49.922314 2026] [cgi:error] [pid 27512:tid 1928] [client 5.61.209.43:54758] AH02811: script not found or unable to stat: C:/xampp/cgi-bin/luci
+[Wed Jun 17 23:00:45.245680 2026] [cgi:error] [pid 27512:tid 1932] [client 5.61.209.43:55802] AH02811: script not found or unable to stat: C:/xampp/cgi-bin/luci

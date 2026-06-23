@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Kreon:wght@300..700&display=swap'); /* url of the font */
+
+
+body {
+    background-color: #1C1E2A;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    font-family: Kreon;
+    text-align: center;
+    font-size: 64px;
+    color:#FFFFFF;
+    margin-top: 0;
+    margin-bottom: 0;
+    text-shadow: 0px 3px 7px #D01717;
+    letter-spacing: -3%;
+}
+
+.h1-background {
+    background-color: rgba(151, 158, 199, 0.2);
+    margin-top: 0;
+    padding-top: 0;
+    border-bottom: solid 1px #FFFFFF;
+    box-shadow: 0px -10px 10px #C3FF00 inset, 0 2px 10px #C3FF00;
+    padding-top: 14px;
+    padding-bottom: 14px;
+}
+
+.header-tabs {
+    font-family: Kreon;
+    color: #FFFFFF;
+    background-color: rgba(151, 158, 199, 0.2);    
+    font-size: 32px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    height: 67px;
+    letter-spacing: -3%;
+}
+/*
+#par-mums {
+    margin-right: 85px;
+}
+
+#kontakti {
+    margin-left: 85px;
+}
+*/
+#rectangle {
+    width: 95px;
+    height: 6px;
+    background-color: #FFFFFF;
+    box-shadow: 0 5px 10px #C3FF00, 0 -5px 10px #C3FF00;
+    margin: 0 54px ;
+}
+
+.col-box {
+    height: 67px;
+    width: 6px;
+    background-color: #FFFFFF;
+    box-shadow: -5px 0 10px #C3FF00, 5px 0 10px #C3FF00;
+    margin: 0 37px;
+}
