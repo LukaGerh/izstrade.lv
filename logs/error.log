@@ -50,3 +50,40 @@
 [Wed Jun 17 21:30:31.271575 2026] [php:error] [pid 27512:tid 1928] [client 172.185.40.47:32864] script 'C:/www/izstrade.lv/index.php' not found or unable to stat
 [Wed Jun 17 22:04:49.922314 2026] [cgi:error] [pid 27512:tid 1928] [client 5.61.209.43:54758] AH02811: script not found or unable to stat: C:/xampp/cgi-bin/luci
 [Wed Jun 17 23:00:45.245680 2026] [cgi:error] [pid 27512:tid 1932] [client 5.61.209.43:55802] AH02811: script not found or unable to stat: C:/xampp/cgi-bin/luci
+[Tue Jun 23 20:08:45.347280 2026] [cgi:error] [pid 12784:tid 1932] [client 5.61.209.43:45440] AH02811: script not found or unable to stat: C:/xampp/cgi-bin/luci
+[Tue Jun 23 21:30:08.163333 2026] [cgi:error] [pid 12784:tid 1920] [client 5.61.209.43:59494] AH02811: script not found or unable to stat: C:/xampp/cgi-bin/luci
+[Tue Jun 23 21:46:30.890552 2026] [cgi:error] [pid 12784:tid 1920] [client 221.159.119.6:40454] AH02811: script not found or unable to stat: C:/xampp/cgi-bin/luci
+[Tue Jun 23 21:46:31.277339 2026] [cgi:error] [pid 12784:tid 1920] [client 221.159.119.6:40577] AH02811: script not found or unable to stat: C:/xampp/cgi-bin/luci
+[Tue Jun 23 22:48:08.311600 2026] [cgi:error] [pid 12784:tid 1920] [client 5.61.209.43:41220] AH02811: script not found or unable to stat: C:/xampp/cgi-bin/luci
+[Wed Jun 24 14:51:40.267817 2026] [cgi:error] [pid 6716:tid 1932] [client 5.61.209.43:38698] AH02811: script not found or unable to stat: C:/xampp/cgi-bin/luci
+[Wed Jun 24 15:30:34.963764 2026] [php:error] [pid 6716:tid 1952] [client 65.49.1.132:10868] script 'C:/www/izstrade.lv/info.php' not found or unable to stat
+[Wed Jun 24 15:30:45.372370 2026] [php:error] [pid 6716:tid 1952] [client 65.49.1.132:25710] script 'C:/www/izstrade.lv/phpinfo.php' not found or unable to stat
+[Wed Jun 24 15:39:52.505180 2026] [cgi:error] [pid 6716:tid 1952] [client 5.61.209.43:59502] AH02811: script not found or unable to stat: C:/xampp/cgi-bin/luci
+[Wed Jun 24 16:39:25.507725 2026] [cgi:error] [pid 6716:tid 1952] [client 5.61.209.43:46954] AH02811: script not found or unable to stat: C:/xampp/cgi-bin/luci
+[Wed Jun 24 17:29:32.119502 2026] [cgi:error] [pid 6716:tid 1932] [client 5.61.209.43:50348] AH02811: script not found or unable to stat: C:/xampp/cgi-bin/luci
+[Wed Jun 24 19:21:34.009642 2026] [cgi:error] [pid 6716:tid 1952] [client 5.61.209.43:42672] AH02811: script not found or unable to stat: C:/xampp/cgi-bin/luci
+[Wed Jun 24 20:07:13.440483 2026] [php:error] [pid 6716:tid 1932] [client 213.209.159.175:23789] script 'C:/www/izstrade.lv/settings.php' not found or unable to stat
+[Wed Jun 24 20:07:16.270226 2026] [php:error] [pid 6716:tid 1932] [client 213.209.159.175:23789] script 'C:/www/izstrade.lv/admin.php' not found or unable to stat
+[Wed Jun 24 20:07:16.899129 2026] [php:error] [pid 6716:tid 1932] [client 213.209.159.175:23789] script 'C:/www/izstrade.lv/phpinfo.php' not found or unable to stat
+[Wed Jun 24 20:07:16.946466 2026] [php:error] [pid 6716:tid 1932] [client 213.209.159.175:23789] script 'C:/www/izstrade.lv/info.php' not found or unable to stat
+[Wed Jun 24 20:07:17.036691 2026] [authz_core:error] [pid 6716:tid 1932] [client 213.209.159.175:17271] AH01630: client denied by server configuration: C:/xampp/phpMyAdmin/
+[Wed Jun 24 20:07:17.261936 2026] [authz_core:error] [pid 6716:tid 1932] [client 213.209.159.175:17271] AH01630: client denied by server configuration: C:/www/izstrade.lv/server-status
+[Wed Jun 24 20:07:18.916325 2026] [authz_core:error] [pid 6716:tid 1932] [client 213.209.159.175:17271] AH01630: client denied by server configuration: C:/www/izstrade.lv/.htpasswd
+[Wed Jun 24 20:07:18.961119 2026] [authz_core:error] [pid 6716:tid 1932] [client 213.209.159.175:17271] AH01630: client denied by server configuration: C:/www/izstrade.lv/.htaccess
+[Wed Jun 24 20:07:20.805627 2026] [php:error] [pid 6716:tid 1932] [client 213.209.159.175:17271] script 'C:/www/izstrade.lv/wp-login.php' not found or unable to stat
+[Wed Jun 24 20:07:20.850921 2026] [php:error] [pid 6716:tid 1932] [client 213.209.159.175:17271] script 'C:/www/izstrade.lv/wp-config.php' not found or unable to stat
+[Wed Jun 24 20:07:20.895794 2026] [php:error] [pid 6716:tid 1932] [client 213.209.159.175:17271] script 'C:/www/izstrade.lv/adminer.php' not found or unable to stat
+[Wed Jun 24 20:07:21.476081 2026] [php:error] [pid 6716:tid 1932] [client 213.209.159.175:17271] script 'C:/www/izstrade.lv/config.php' not found or unable to stat
+[Wed Jun 24 20:07:21.521922 2026] [php:error] [pid 6716:tid 1932] [client 213.209.159.175:17271] script 'C:/www/izstrade.lv/wp-config.php' not found or unable to stat
+[Wed Jun 24 20:07:21.924238 2026] [php:error] [pid 6716:tid 1932] [client 213.209.159.175:16735] script 'C:/www/izstrade.lv/.env.php' not found or unable to stat
+[Wed Jun 24 20:07:21.968879 2026] [php:error] [pid 6716:tid 1932] [client 213.209.159.175:16735] script 'C:/www/izstrade.lv/.env.sample.php' not found or unable to stat
+[Wed Jun 24 20:07:22.013950 2026] [php:error] [pid 6716:tid 1932] [client 213.209.159.175:16735] script 'C:/www/izstrade.lv/.env.local.php' not found or unable to stat
+[Wed Jun 24 20:07:22.058731 2026] [php:error] [pid 6716:tid 1932] [client 213.209.159.175:16735] script 'C:/www/izstrade.lv/.env.production.php' not found or unable to stat
+[Wed Jun 24 20:07:22.102802 2026] [php:error] [pid 6716:tid 1932] [client 213.209.159.175:16735] script 'C:/www/izstrade.lv/config.dev.php' not found or unable to stat
+[Wed Jun 24 20:07:22.566455 2026] [php:error] [pid 6716:tid 1932] [client 213.209.159.175:16735] script 'C:/www/izstrade.lv/.env.example.php' not found or unable to stat
+[Wed Jun 24 20:07:22.610711 2026] [php:error] [pid 6716:tid 1932] [client 213.209.159.175:16735] script 'C:/www/izstrade.lv/app_dev.php' not found or unable to stat
+[Wed Jun 24 20:15:41.083683 2026] [cgi:error] [pid 6716:tid 1932] [client 5.61.209.43:38888] AH02811: script not found or unable to stat: C:/xampp/cgi-bin/luci
+[Wed Jun 24 21:21:16.554898 2026] [cgi:error] [pid 6716:tid 1952] [client 5.61.209.43:41964] AH02811: script not found or unable to stat: C:/xampp/cgi-bin/luci
+[Wed Jun 24 22:30:31.848896 2026] [cgi:error] [pid 6716:tid 1952] [client 5.61.209.43:57712] AH02811: script not found or unable to stat: C:/xampp/cgi-bin/luci
+[Sun Jun 28 15:39:47.202524 2026] [php:error] [pid 16884:tid 1940] [client 216.218.206.66:41658] script 'C:/www/izstrade.lv/info.php' not found or unable to stat
+[Sun Jun 28 15:39:49.572429 2026] [php:error] [pid 16884:tid 1940] [client 216.218.206.66:41670] script 'C:/www/izstrade.lv/phpinfo.php' not found or unable to stat

@@ -1,13 +1,13 @@
 @import url('https://fonts.googleapis.com/css2?family=Kreon:wght@300..700&display=swap'); /* url of the font */
 
 
-body {
+body{
     background-color: #1C1E2A;
     margin: 0;
     padding: 0;
 }
 
-h1 {
+h1{
     font-family: Kreon;
     text-align: center;
     font-size: 64px;
@@ -18,7 +18,18 @@ h1 {
     letter-spacing: -3%;
 }
 
-.h1-background {
+h2{
+    font-family: Kreon;
+    text-align: center;
+    font-size: 40px;
+    color:#FFFFFF;
+    margin-top: 81px;
+    margin-bottom: 0;
+    text-shadow: 0px 3px 7px #D01717;
+    letter-spacing: -3%;
+}
+
+.h1-background{
     background-color: rgba(151, 158, 199, 0.2);
     margin-top: 0;
     padding-top: 0;
@@ -28,7 +39,7 @@ h1 {
     padding-bottom: 14px;
 }
 
-.header-tabs {
+.header-tabs{
     font-family: Kreon;
     color: #FFFFFF;
     background-color: rgba(151, 158, 199, 0.2);    
@@ -49,7 +60,7 @@ h1 {
     margin-left: 85px;
 }
 */
-#rectangle {
+#rectangle{
     width: 95px;
     height: 6px;
     background-color: #FFFFFF;
@@ -57,10 +68,66 @@ h1 {
     margin: 0 54px ;
 }
 
-.col-box {
+.col-box{
     height: 67px;
     width: 6px;
     background-color: #FFFFFF;
     box-shadow: -5px 0 10px #C3FF00, 5px 0 10px #C3FF00;
     margin: 0 37px;
+}
+
+.slide-container{
+    background-color: rgba(151, 158, 199, 0.2);
+    display: block;
+    justify-content: center;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.inline-slider{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.arrow-back{
+    color: white;
+    background: none;
+    border: none;
+    font-size: 48px !important;
+}
+
+.slide-images{
+    width: 1024px;
+    height: 434px;
+    border-radius: 20px;
+    filter: blur(1px);
+    padding: 67px 64px 26px;
+}
+
+#img1{
+    display: flex;
+}
+
+#img2{
+    display: none;
+}
+
+#img3{
+    display: none;
+}
+
+.arrow-forward{
+    color: white;
+    background: none;
+    border: none;
+    font-size: 48px !important;
+}
+
+.radio-buttons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 29px;
+    color: white;
 }
