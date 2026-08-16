@@ -87,3 +87,42 @@
 [Wed Jun 24 22:30:31.848896 2026] [cgi:error] [pid 6716:tid 1952] [client 5.61.209.43:57712] AH02811: script not found or unable to stat: C:/xampp/cgi-bin/luci
 [Sun Jun 28 15:39:47.202524 2026] [php:error] [pid 16884:tid 1940] [client 216.218.206.66:41658] script 'C:/www/izstrade.lv/info.php' not found or unable to stat
 [Sun Jun 28 15:39:49.572429 2026] [php:error] [pid 16884:tid 1940] [client 216.218.206.66:41670] script 'C:/www/izstrade.lv/phpinfo.php' not found or unable to stat
+[Thu Jul 02 17:15:45.143874 2026] [core:error] [pid 12448:tid 1948] [client 101.36.104.242:37028] AH10244: invalid URI path (/cgi-bin/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/bin/sh)
+[Thu Jul 02 17:15:46.070945 2026] [core:error] [pid 12448:tid 1948] [client 101.36.104.242:40536] AH10244: invalid URI path (/cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh)
+[Thu Jul 02 17:16:13.720138 2026] [php:error] [pid 12448:tid 1948] [client 101.36.104.242:43604] script 'C:/www/izstrade.lv/index.php' not found or unable to stat
+[Thu Jul 02 17:16:15.151484 2026] [php:error] [pid 12448:tid 1948] [client 101.36.104.242:43604] script 'C:/www/izstrade.lv/index.php' not found or unable to stat
+[Thu Jul 02 17:16:15.968568 2026] [php:error] [pid 12448:tid 1948] [client 101.36.104.242:43604] script 'C:/www/izstrade.lv/index.php' not found or unable to stat
+[Thu Jul 02 17:52:10.528554 2026] [core:error] [pid 12448:tid 1904] [client 207.175.4.233:37936] AH00135: Invalid method in request DLLB / HTTP/1.1
+[Thu Jul 02 17:55:12.176334 2026] [core:error] [pid 12448:tid 1912] [client 103.56.114.108:52550] AH10244: invalid URI path (/cgi-bin/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/bin/sh)
+[Thu Jul 02 17:55:12.584140 2026] [core:error] [pid 12448:tid 1912] [client 103.56.114.108:52564] AH10244: invalid URI path (/cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh)
+[Thu Jul 02 17:55:34.015632 2026] [php:error] [pid 12448:tid 1912] [client 103.56.114.108:52578] script 'C:/www/izstrade.lv/index.php' not found or unable to stat
+[Thu Jul 02 17:55:37.924162 2026] [php:error] [pid 12448:tid 1912] [client 103.56.114.108:52578] script 'C:/www/izstrade.lv/index.php' not found or unable to stat
+[Thu Jul 09 17:24:53.070308 2026] [php:error] [pid 24336:tid 1788] [client 34.34.103.195:57388] script 'C:/www/izstrade.lv/config.php' not found or unable to stat
+[Thu Jul 09 17:24:53.226273 2026] [php:error] [pid 24336:tid 1868] [client 34.34.103.195:57622] script 'C:/www/izstrade.lv/configuration.php' not found or unable to stat
+[Thu Jul 09 17:24:53.351102 2026] [authz_core:error] [pid 24336:tid 1896] [client 34.34.103.195:57750] AH01630: client denied by server configuration: C:/www/izstrade.lv/.htpasswd
+[Thu Jul 09 17:24:53.358324 2026] [php:error] [pid 24336:tid 1796] [client 34.34.103.195:57770] script 'C:/www/izstrade.lv/info.php' not found or unable to stat
+[Thu Jul 09 17:24:53.392846 2026] [php:error] [pid 24336:tid 1836] [client 34.34.103.195:57756] script 'C:/www/izstrade.lv/phpinfo.php' not found or unable to stat
+[Thu Jul 09 17:24:53.537831 2026] [php:error] [pid 24336:tid 1892] [client 34.34.103.195:58026] script 'C:/www/izstrade.lv/.env.local.php' not found or unable to stat
+[Thu Jul 09 17:24:54.477054 2026] [php:error] [pid 24336:tid 1892] [client 34.34.103.195:57542] script 'C:/www/izstrade.lv/wp-config.php' not found or unable to stat
+[Fri Jul 10 19:15:38.680017 2026] [cgi:error] [pid 13136:tid 1940] [client 110.38.251.221:38477] AH02809: Options ExecCGI is off in this directory: C:/www/izstrade.lv/setup.cgi
+[Fri Jul 10 19:28:48.979997 2026] [cgi:error] [pid 13136:tid 1920] [client 5.61.209.43:45198] AH02811: script not found or unable to stat: C:/xampp/cgi-bin/luci
+[Tue Jul 14 19:44:44.685555 2026] [core:error] [pid 15948:tid 1928] [client 120.48.32.130:37132] AH10244: invalid URI path (/cgi-bin/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/bin/sh)
+[Tue Jul 14 19:44:47.514138 2026] [core:error] [pid 15948:tid 1928] [client 120.48.32.130:40828] AH10244: invalid URI path (/cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh)
+[Thu Aug 06 19:06:42.573149 2026] [cgi:error] [pid 10512:tid 1904] [client 45.205.1.131:34038] AH02809: Options ExecCGI is off in this directory: C:/www/izstrade.lv/dispatch.asp
+[Sun Aug 09 13:19:43.501249 2026] [cgi:error] [pid 1996:tid 1992] [client 45.205.1.131:45816] AH02809: Options ExecCGI is off in this directory: C:/www/izstrade.lv/dispatch.asp
+[Sun Aug 09 14:35:02.174305 2026] [core:error] [pid 1996:tid 1964] [client 130.211.107.54:58158] AH00135: Invalid method in request PIVD / HTTP/1.1
+[Sun Aug 09 16:12:25.344701 2026] [cgi:error] [pid 1996:tid 1948] [client 45.205.1.131:56958] AH02809: Options ExecCGI is off in this directory: C:/www/izstrade.lv/dispatch.asp
+[Sun Aug 09 18:19:26.618604 2026] [cgi:error] [pid 1996:tid 1964] [client 45.205.1.131:49228] AH02809: Options ExecCGI is off in this directory: C:/www/izstrade.lv/dispatch.asp
+[Sun Aug 09 18:36:12.205509 2026] [cgi:error] [pid 1996:tid 1964] [client 153.117.32.82:58348] AH02809: Options ExecCGI is off in this directory: C:/www/izstrade.lv/setup.cgi
+[Tue Aug 11 18:20:12.493315 2026] [cgi:error] [pid 21664:tid 1908] [client 45.205.1.131:34578] AH02809: Options ExecCGI is off in this directory: C:/www/izstrade.lv/dispatch.asp
+[Tue Aug 11 18:33:38.907364 2026] [php:error] [pid 21664:tid 1924] [client 213.209.159.154:47743] script 'C:/www/izstrade.lv/app_dev.php' not found or unable to stat
+[Tue Aug 11 18:33:39.442937 2026] [php:error] [pid 21664:tid 1924] [client 213.209.159.154:47743] script 'C:/www/izstrade.lv/phpinfo.php' not found or unable to stat
+[Tue Aug 11 18:33:39.799737 2026] [php:error] [pid 21664:tid 1924] [client 213.209.159.154:47743] script 'C:/www/izstrade.lv/.env.php' not found or unable to stat
+[Tue Aug 11 18:33:39.845076 2026] [php:error] [pid 21664:tid 1924] [client 213.209.159.154:47743] script 'C:/www/izstrade.lv/.env.sample.php' not found or unable to stat
+[Tue Aug 11 18:33:39.888539 2026] [php:error] [pid 21664:tid 1924] [client 213.209.159.154:47743] script 'C:/www/izstrade.lv/.env.local.php' not found or unable to stat
+[Tue Aug 11 18:33:39.933451 2026] [php:error] [pid 21664:tid 1924] [client 213.209.159.154:47743] script 'C:/www/izstrade.lv/.env.production.php' not found or unable to stat
+[Tue Aug 11 18:33:39.978075 2026] [php:error] [pid 21664:tid 1924] [client 213.209.159.154:47743] script 'C:/www/izstrade.lv/config.dev.php' not found or unable to stat
+[Tue Aug 11 18:33:40.424856 2026] [php:error] [pid 21664:tid 1924] [client 213.209.159.154:47743] script 'C:/www/izstrade.lv/.env.example.php' not found or unable to stat
+[Tue Aug 11 18:33:40.468340 2026] [php:error] [pid 21664:tid 1924] [client 213.209.159.154:47743] script 'C:/www/izstrade.lv/app_dev.php' not found or unable to stat
+[Tue Aug 11 18:33:43.253890 2026] [cgi:error] [pid 21664:tid 1924] [client 213.209.159.154:9871] AH02811: script not found or unable to stat: C:/xampp/cgi-bin/.env
+[Wed Aug 12 18:48:39.156452 2026] [cgi:error] [pid 27984:tid 1944] [client 45.205.1.131:57794] AH02809: Options ExecCGI is off in this directory: C:/www/izstrade.lv/dispatch.asp

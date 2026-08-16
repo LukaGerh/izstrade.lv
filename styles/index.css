@@ -18,6 +18,16 @@ h1{
     letter-spacing: -3%;
 }
 
+.h1-background{
+    background-color: rgba(151, 158, 199, 0.2);
+    margin-top: 0;
+    padding-top: 0;
+    border-bottom: solid 1px #FFFFFF;
+    box-shadow: 0px -10px 10px #C3FF00 inset, 0 2px 10px #C3FF00;
+    padding-top: 14px;
+    padding-bottom: 14px;
+}
+
 h2{
     font-family: Kreon;
     text-align: center;
@@ -27,16 +37,6 @@ h2{
     margin-bottom: 0;
     text-shadow: 0px 3px 7px #D01717;
     letter-spacing: -3%;
-}
-
-.h1-background{
-    background-color: rgba(151, 158, 199, 0.2);
-    margin-top: 0;
-    padding-top: 0;
-    border-bottom: solid 1px #FFFFFF;
-    box-shadow: 0px -10px 10px #C3FF00 inset, 0 2px 10px #C3FF00;
-    padding-top: 14px;
-    padding-bottom: 14px;
 }
 
 .header-tabs{
@@ -107,6 +107,7 @@ h2{
 
 #img1{
     display: flex;
+    color: none;
 }
 
 #img2{
@@ -130,4 +131,60 @@ h2{
     align-items: center;
     padding-bottom: 29px;
     color: white;
+}
+
+footer{
+    background-color: rgba(151, 158, 199, 0.07);
+    margin-top: 168px;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.footer_titles{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 8px;
+}
+
+ 
+.sazinai{
+    margin: 0 383px/*325.5px*/ 0 118px; 
+}
+
+.uzzini_vairak{
+    text-align: end;
+    margin: 0 118px 0 268px/*325.5px*/;
+}  
+
+.all-links{
+    display: flex;
+    justify-content: center;
+    font-family: Kreon;
+    font-weight: 500;
+    font-size: 40px;
+}
+
+.sazinai-kontakti{
+    margin: 19px /*388px*/300px 0 124px;
+    white-space: nowrap;
+    
+}
+
+
+.right-links a{
+    display: grid;
+    margin: 0 166px 0 404px;
+    white-space:nowrap;
+}
+
+.rights-reserved{
+    text-align: center;
+    color: white;
+    font-family: Kreon;
+    font-weight: 500;
+    font-size: 24px;
+    margin-bottom: 0;
+    padding-top: 12px;
+    padding-bottom: 12px;
 }
