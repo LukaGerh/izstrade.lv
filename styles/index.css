@@ -97,26 +97,15 @@ h2{
     font-size: 48px !important;
 }
 
-.slide-images{
+.slide-images img{
+    display: none;
     width: 1024px;
     height: 434px;
     border-radius: 20px;
     filter: blur(1px);
     padding: 67px 64px 26px;
 }
-
-#img1{
-    display: flex;
-    color: none;
-}
-
-#img2{
-    display: none;
-}
-
-#img3{
-    display: none;
-}
+.slide-images.active { display: block; }
 
 .arrow-forward{
     color: white;

@@ -15,15 +15,16 @@ const back_arrow = document.getElementById("button_back");
 const forward_arrow = document.getElementById("button_forward");
 
 
-let images = document.querySelectorAll('.slide-images');
-let rButtons = document.querySelectorAll('.radio-buttons');
+let images = document.querySelectorAll('.slide-images img');
+let rButtons = document.querySelectorAll('.radio-buttons span');
 let currentIndex = 0;
 
-const back_arrow_clicked = back_arrow.addEventListener("click", swipe_left);
-const forward_arrow_state = forward_arrow.addEventListener("click", swipe_right);
+back_arrow.addEventListener("click",()=>swipe_left());
+/*forward_arrow.addEventListener("click", swipe_right);*/
 
 
-function swipe_left(array){
+function swipe_left(){
+
     if(currentIndex == 0){
         currentIndex = images.length - 1;
 
@@ -31,14 +32,9 @@ function swipe_left(array){
     else
         currentIndex -= 1;
 
-    for(let i = 0; i < array.length; i++ ){
-       if(i == currentIndex){
-        array[currentIndex].classList.add('active');
-       }
-       else{
-        array[currentIndex].classList.add('inactive')
-       }
-
+    for(let i = 0; i < images.length; i++ ){
+        images[i].classList.toggle('active', i==currentIndex);
+        rButtons[i].classList.toggle('active', i==currentIndex);
     }
 }
 
